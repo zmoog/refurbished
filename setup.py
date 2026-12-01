@@ -17,7 +17,7 @@ setup(
     keywords=[],
     install_requires=[
         "beautifulsoup4 >= 4.11.1",
-        "click ==8.5.0",
+        "click ==8.5.1",
         "price-parser ==0.5.1",
         "pydantic >=2.10,<3.0",
         "requests >= 2.28.1",
@@ -28,7 +28,7 @@ setup(
             "pytest==9.2.0",
             "black==26.10.1",
             "isort==9.0.2",
-            "flake8==7.4.1; python_version < '3.11'",
+            "flake8==7.5.0; python_version < '3.11'",
             "flake8==7.5.0; python_version >= '3.11'",
         ],
     },
